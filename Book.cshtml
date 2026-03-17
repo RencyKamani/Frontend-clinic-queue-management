@@ -1,0 +1,19 @@
+﻿<!-- ===================== Patient/Book.cshtml ===================== -->
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h3>Book Appointment</h3>
+
+<form method="post">
+    <div class="mb-3">
+        <label>Date</label>
+        <input type="date" name="appointmentDate" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Time Slot</label>
+        <input type="text" name="timeSlot" class="form-control" placeholder="10:00-10:30" />
+    </div>
+
+    <button class="btn btn-success">Book</button>
+</form>

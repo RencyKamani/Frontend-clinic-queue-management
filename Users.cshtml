@@ -1,0 +1,31 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!-- ===================== Admin/Users.cshtml ===================== -->
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@model List<Clinic_Queue_Management.Models.User>
+
+<h3>Users</h3>
+
+<a href="/Admin/CreateUser" class="btn btn-primary mb-2">Add User</a>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+    </tr>
+
+    @foreach (var u in Model)
+    {
+        <tr>
+            <td>@u.name</td>
+            <td>@u.email</td>
+            <td>@u.role</td>
+        </tr>
+    }
+</table>

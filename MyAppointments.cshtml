@@ -1,0 +1,28 @@
+﻿<!-- ===================== PATIENT ===================== -->
+@model List<Clinic_Queue_Management.Models.Appointment>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h3>My Appointments</h3>
+
+<table class="table table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Status</th>
+            <th>Token</th>
+        </tr>
+    </thead>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.appointmentDate</td>
+            <td>@item.timeSlot</td>
+            <td><span class="badge bg-info">@item.status</span></td>
+            <td>@item.queueEntry?.tokenNumber</td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,30 @@
+﻿<!-- ===================== RECEPTIONIST ===================== -->
+@model List<Clinic_Queue_Management.Models.QueueEntry>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h3>Queue Management</h3>
+
+<table class="table">
+    <thead class="table-dark">
+        <tr>
+            <th>Token</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.tokenNumber</td>
+            <td>@item.status</td>
+            <td>
+                <a href="/Receptionist/UpdateStatus?id=@item.id&status=in_progress" class="btn btn-warning btn-sm">Start</a>
+                <a href="/Receptionist/UpdateStatus?id=@item.id&status=done" class="btn btn-success btn-sm">Done</a>
+                <a href="/Receptionist/UpdateStatus?id=@item.id&status=skipped" class="btn btn-danger btn-sm">Skip</a>
+            </td>
+        </tr>
+    }
+</table>

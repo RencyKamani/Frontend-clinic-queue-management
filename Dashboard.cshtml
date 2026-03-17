@@ -1,0 +1,42 @@
+﻿<!-- ===================== IMPROVED DASHBOARD ===================== -->
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4">Admin Dashboard</h2>
+
+<div class="row g-3">
+
+    <div class="col-md-3">
+        <div class="card text-white bg-primary p-3">
+            <h6>Total Users</h6>
+            <h3>@ViewBag.TotalUsers</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-success p-3">
+            <h6>Doctors</h6>
+            <h3>@ViewBag.Doctors</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-warning p-3">
+            <h6>Patients</h6>
+            <h3>@ViewBag.Patients</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-danger p-3">
+            <h6>Receptionists</h6>
+            <h3>@ViewBag.Receptionists</h3>
+        </div>
+    </div>
+
+</div>
+
+<div class="mt-4">
+    <a href="/Admin/Users" class="btn btn-dark">Manage Users</a>
+</div>
